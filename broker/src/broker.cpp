@@ -74,9 +74,6 @@ void Broker::run()
 
         removeDeadWorkers();
         dispatchJobs();
-
-        removeDeadWorkers();
-        dispatchJobs();
     }
 }
 
