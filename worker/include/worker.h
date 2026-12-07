@@ -37,7 +37,7 @@ private:
     std::string     m_workerId;
     zmq::context_t  m_context;
     zmq::socket_t   m_socket;        // DEALER, connects to the broker backend
-    ProcessExecutor m_executor;      // destroyed first: kills a running job before the socket closes
+    ProcessExecutor m_executor;      // executes a job
     std::string     m_currentJobId;  // empty when idle
 
     std::chrono::steady_clock::time_point m_lastHeartbeatSent;
